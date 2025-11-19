@@ -9,7 +9,7 @@ El grupo está formado por:
 
 | Nombre                     | Rol |
 | -------------------------- | --- |
-| (CEO) Martín Suárez García | XXX |
+| Martín Suárez García       | CEO |
 | Xabier Primoi Martínez     | XXX |
 | André Vázquez Varela       | XXX |
 | Alicia Sambade Mata        | XXX |
