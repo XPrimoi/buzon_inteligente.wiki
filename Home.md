@@ -7,12 +7,12 @@
 
 El grupo está formado por:
 
-| Nombre                     | Rol |
-| -------------------------- | --- |
-| Martín Suárez García       | CEO |
-| Xabier Primoi Martínez     | XXX |
-| André Vázquez Varela       | XXX |
-| Alicia Sambade Mata        | XXX |
+| Nombre                     | Rol         |
+| -------------------------- | ----------- |
+| Martín Suárez García       | CEO         |
+| Xabier Primoi Martínez     | Por definir |
+| André Vázquez Varela       | Por definir |
+| Alicia Sambade Mata        | Por definir |
 
 ## Descripción del proyecto
 
