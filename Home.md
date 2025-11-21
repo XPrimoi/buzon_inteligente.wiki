@@ -16,9 +16,9 @@ El grupo está formado por:
 
 ## Descripción del proyecto
 
-Desarrollo de un buzón inteligente que permita guardar cartas o pequeños paquetes, que cuente con puerta para recoger las cartas/paquetes y pestaña movible para la introducción de cartas/paquetes. El buzón permite detectar la presencia de cartas/paquetes en su interior, ilumina su interior automáticamente cuando esté abierto, permite su bloqueo y desbloqueo mediante la introducción de un código o por comunicación RFID, identificando el cambio de estado entre bloqueado y desbloqueado con un LED y el guardado de información de apertura de la pestaña de introducción de cartas/paquetes desde la última apertura.
+Desarrollo de un buzón inteligente que permita guardar cartas o pequeños paquetes, que cuente con puerta para recoger las cartas/paquetes y pestaña movible para la introducción de cartas/paquetes. El buzón permite detectar la presencia de cartas/paquetes en su interior, ilumina su interior automáticamente cuando esté abierto, permite su bloqueo y desbloqueo mediante la introducción de un código o por comunicación RFID, identificando el cambio de estado entre bloqueado y desbloqueado con un LED y el guardado de información, en forma de log, de introducción de cartas/paquetes.
 
-Adicionalmente, cuenta con una integración con una API externa que permite, de forma remota, consultar la presencia de cartas/paquetes en su interior, revisar los logs de apertura de la pestaña del buzón la última apertura y bloquear y desbloquear el buzón.
+Adicionalmente, cuenta con una integración con una API externa que permite, de forma remota, consultar la presencia de cartas/paquetes en su interior, revisar los logs de introducción de cartas/paquetes al buzón y bloquear y desbloquear el buzón.
 
 ## Sensores requeridos
 
