@@ -16,9 +16,9 @@ El grupo está formado por:
 
 ## Descripción del proyecto
 
-Desarrollo de un buzón inteligente que permita guardar cartas o pequeños paquetes. El buzón permite detectar la presencia de cartas/paquetes en su interior, ilumina su interior automáticamente cuando esté abierto, permite su bloqueo y desbloqueo mediante la introducción de un código o por comunicación RFID y cuenta el total de cartas/paquetes que se han introducido desde la última apertura.
+Desarrollo de un buzón inteligente que permita guardar cartas o pequeños paquetes, que cuente con puerta para recoger las cartas/paquetes y pestaña movible para la introducción de cartas/paquetes. El buzón permite detectar la presencia de cartas/paquetes en su interior, ilumina su interior automáticamente cuando esté abierto, permite su bloqueo y desbloqueo mediante la introducción de un código o por comunicación RFID, identificando el cambio de estado entre bloqueado y desbloqueado con un LED y el guardado de información de apertura de la pestaña de introducción de cartas/paquetes desde la última apertura.
 
-Adicionalmente, cuenta con una integración con una API externa que permite, de forma remota, consultar la presencia de cartas/paquetes en su interior, revisar el número de cartas/paquetes introducidos desde la última apertura y bloquear y desbloquear el buzón.
+Adicionalmente, cuenta con una integración con una API externa que permite, de forma remota, consultar la presencia de cartas/paquetes en su interior, revisar los logs de apertura de la pestaña del buzón la última apertura y bloquear y desbloquear el buzón.
 
 ## Sensores requeridos
 
@@ -31,6 +31,7 @@ Adicionalmente, cuenta con una integración con una API externa que permite, de 
 | Collision Sensor               | Bloqueo y desbloqueo del buzón            | Si                   |
 | 4x3/4x4 Membrane Keypad Module | Bloqueo y desbloqueo del buzón            | No                   |
 | RC522 RFID Module              | Bloqueo y desbloqueo del buzón            | No                   |
+| Collision Sensor               | Conteo de cartas/paquetes                 | Si                   |
 | Digital IR Receiver Module     | Conteo de cartas/paquetes                 | Si                   |
 | Digital IR Transmitter Module  | Conteo de cartas/paquetes                 | Si                   |
 
