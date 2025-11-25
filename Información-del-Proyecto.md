@@ -1,6 +1,5 @@
 # Proyecto de Buzón Inteligente
 
-
 | Nombre del grupo | Nombre de la solución IoT |
 | ---------------- | ------------------------- |
 | USC Grupo 2      | Buzón Inteligente         |
