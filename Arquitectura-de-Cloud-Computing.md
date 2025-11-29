@@ -1,7 +1,7 @@
 # Arquitectura Cloud
 
 ## Diagrama de arquitectura
-![Diagrama de arquitectura cloud](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/diagrama-arquitectura-cloud.png)
+![Diagrama de arquitectura cloud](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/diagrama-a![alt](url)rquitectura-cloud.png)
 
 La arquitectura del proyecto se compone de cuatro capas.
 
@@ -39,4 +39,4 @@ Engloba a todos los usuarios que pueden interactuar con el buzón, de forma fís
 ## Integración con Open Weather Map
 
 ## Dashboard
-<img width="2631" height="1625" alt="image" src="https://github.com/user-attachments/assets/e8c8786b-2e94-4b0c-97a1-4bdaf5b141d9"/>
+<img width="1000" height="1625" alt="image" src="https://github.com/user-attachments/assets/e8c8786b-2e94-4b0c-97a1-4bdaf5b141d9"/>
