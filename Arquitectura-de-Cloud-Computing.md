@@ -36,6 +36,7 @@ Engloba a todos los usuarios que pueden interactuar con el buzón, de forma fís
 ### Comunicación entre capas
 ...Mosquitto MQTT...
 
-## Dashboard
-
 ## Integración con Open Weather Map
+
+## Dashboard
+<img width="2631" height="1625" alt="image" src="https://github.com/user-attachments/assets/e8c8786b-2e94-4b0c-97a1-4bdaf5b141d9"/>
