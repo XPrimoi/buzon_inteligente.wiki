@@ -56,4 +56,5 @@ Este dashboard centraliza la información obtenida por los sensores del buzón i
 ### Tiempo meteorológico
 - Temperatura:
 - Humedad:
+- Ciudad:
 - Estado:
