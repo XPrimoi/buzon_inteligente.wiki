@@ -48,6 +48,8 @@ Este dashboard centraliza la información obtenida por los sensores del buzón i
 ### Puerta del buzón
 - Ángulo de la apertura de la puerta del buzón:
 - Aviso cuando la puerta se queda abierta:
+- Notificación cuando introducen un código erróneo:
+- Notificación cuando introducen un código correcto:
 ### Interior del buzón
 - Gráfica de presión detectada por tiempo:
 - Estado de la luz interior:
@@ -55,4 +57,3 @@ Este dashboard centraliza la información obtenida por los sensores del buzón i
 - Temperatura:
 - Humedad:
 - Estado:
-
