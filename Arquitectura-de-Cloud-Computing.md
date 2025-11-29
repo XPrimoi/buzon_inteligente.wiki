@@ -39,4 +39,4 @@ Engloba a todos los usuarios que pueden interactuar con el buzón, de forma fís
 ## Integración con Open Weather Map
 
 ## Dashboard
-<img width="1000" height="1625" alt="image" src="https://github.com/user-attachments/assets/e8c8786b-2e94-4b0c-97a1-4bdaf5b141d9"/>
+<img width="200" height="400 alt="image" src="https://github.com/user-attachments/assets/e8c8786b-2e94-4b0c-97a1-4bdaf5b141d9"/>
