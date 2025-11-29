@@ -40,3 +40,19 @@ Engloba a todos los usuarios que pueden interactuar con el buzón, de forma fís
 
 ## Dashboard
 ![Dashboard](https://github.com/user-attachments/assets/b8b3a371-a225-4e38-ba90-3a421b87c779)
+### TBD
+Este dashboard centraliza la información obtenida por los sensores del buzón inteligente, ofreciendo una visión clara y en tiempo real del estado y comportamiento del sistema. A continuación, se enumeran los elementos añadidos.
+Tapa del buzón
+- Gráfico de la apertura de la pestaña del buzón por tiempo:
+- Número de veces que se abre la pestaña del buzón:
+Puerta del buzón
+- Ángulo de la apertura de la puerta del buzón:
+- Aviso cuando la puerta se queda abierta:
+Interior del buzón
+- Gráfica de presión detectada por tiempo:
+- Estado de la luz interior:
+Tiempo meteorológico
+- Temperatura:
+- Humedad:
+- Estado:
+
