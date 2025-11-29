@@ -1,7 +1,7 @@
 # Arquitectura Cloud
 
 ## Diagrama de arquitectura
-![Diagrama de arquitectura cloud](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/diagrama-a![alt](url)rquitectura-cloud.png)
+![Diagrama de arquitectura cloud](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/diagrama-arquitectura-cloud.png)
 
 La arquitectura del proyecto se compone de cuatro capas.
 
