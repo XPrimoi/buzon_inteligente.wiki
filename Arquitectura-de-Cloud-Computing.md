@@ -72,4 +72,4 @@ Este dashboard centraliza la información obtenida por los sensores del buzón i
 - Temperatura: Visualización mediante Gauge de la temperatura actual en ºC.
 - Humedad: Visualización mediante Gauge del porcentaje de humedad relativa.
 - Ciudad: Campo de texto indicando la localización monitorizada (A Coruña).
-- Estado: Descripción textual del clima actual (en el ejemplo, "").
+- Estado: Descripción textual del clima actual (en el ejemplo, "Rain").
