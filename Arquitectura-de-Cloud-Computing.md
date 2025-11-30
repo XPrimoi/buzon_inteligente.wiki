@@ -31,7 +31,7 @@ Engloba a todos los usuarios que pueden interactuar con el buzón, de forma fís
 Se ha desplegado en una instancia de Node-RED alojada en FlowFuse que se encarga de las siguientes tareas:
 - Recibir los datos en crudo de los sensores y procesarlos para obtener información útil para el usuario.
 - Gestionar la seguridad del buzón validando la contraseña introducida mediante una función de comparación y gestionando el contador de aperturas utilizando variables de contexto (context.get/set).
-- Monitorear el estado de la puerta y, en caso de que permanezca abierta demasiado tiempo (5 minutos es el tiempo establecido), generar un aviso automático.
+- Monitorear el estado de la puerta y, en caso de que permanezca abierta demasiado tiempo (el tiempo establecido es de 2 segundos), generar un aviso automático.
 
 ### Capa de Nodos IoT
 En esta parte del proyecto, no ha sido posible la creación de una cuenta en la plataforma MyDevices. Como alternativa se ha implementado una simulación de la capa física que emula el comportamiento de los sensores reales del buzón mediante la generación aleatoria de valores en los nodos de función.
