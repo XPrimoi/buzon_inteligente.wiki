@@ -34,7 +34,7 @@ Se ha desplegado en una instancia de Node-RED alojada en FlowFuse que se encarga
 - Monitorear el estado de la puerta y, en caso de que permanezca abierta demasiado tiempo (5 minutos es el tiempo establecido), generar un aviso automático.
 
 ### Capa de Nodos IoT
-En esta parte del proyecto, no ha sido posible la creación de una cuenta en la plataforma MyDevices. Por ello, y tal como se sugiere en el anexo del enunciado de la práctica, se ha implementado una simulación de la capa física que emula el comportamiento de los sensores reales del buzón mediante la generación aleatoria de valores en los nodos de función. Esto se puede observar en la imagen posterior.
+En esta parte del proyecto, no ha sido posible la creación de una cuenta en la plataforma MyDevices. Por ello, y tal como se sugiere en el anexo del enunciado de la práctica, se ha implementado una simulación de la capa física que emula el comportamiento de los sensores reales del buzón mediante la generación aleatoria de valores en los nodos de función. Esto se puede observar en la siguiente imagen.
 
 ![Capa de Nodos IoT](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/alternativa-MyDevices.png)
 
@@ -58,18 +58,18 @@ El sistema realiza peticiones periódicas a la API de OpenWeatherMap para obtene
 ## TBD
 Este dashboard centraliza la información obtenida por los sensores del buzón inteligente, ofreciendo una visión clara y en tiempo real del estado y comportamiento del sistema. A continuación, se enumeran los elementos añadidos.
 ### Tapa del buzón
-- Gráfico de la apertura de la pestaña del buzón por tiempo:
-- Número de veces que se abre la pestaña del buzón:
+- Gráfico de la apertura de la pestaña del buzón por tiempo: Se visualiza mediante un gráfico de líneas el historial de eventos de la ranura superior, permitiendo identificar cuándo se ha depositado correo a lo largo del día.
+- Número de veces que se abre la pestaña del buzón: Un widget numérico gestionado por lógica interna cuenta y acumula cada vez que el sensor de la tapa cambia de estado, permitiendo llevar un registro total de interacciones.
 ### Puerta del buzón
-- Ángulo de la apertura de la puerta del buzón:
-- Aviso cuando la puerta se queda abierta:
-- Notificación cuando introducen un código erróneo:
-- Notificación cuando introducen un código correcto:
+- Ángulo de la apertura de la puerta del buzón: Un gráfico tipo "Gauge" muestra en tiempo real la posición del servomotor (0º a 180º), indicando visualmente si la puerta está "CERRADA" (zona verde) o "ABIERTA" (zona roja).
+- Aviso cuando la puerta se queda abierta: El sistema calcula el tiempo transcurrido desde la apertura; si supera los 5 minutos, se lanza una alerta visual en el dashboard indicando "La puerta lleva ABIERTA más de 5 minutos".
+- Notificación cuando introducen un código erróneo: Si el código recibido por MQTT no coincide con el esperado, aparece una notificación emergente de color rojo: "Se ha introducido un código incorrecto".
+- Notificación cuando introducen un código correcto: Al validar exitosamente el acceso, se muestra una notificación verde confirmando: "Se procede a abrir la puerta".
 ### Interior del buzón
-- Gráfica de presión detectada por tiempo:
-- Estado de la luz interior:
+- Gráfica de presión detectada por tiempo: Un gráfico de líneas monitoriza continuamente los valores del sensor de presión. Los picos en esta gráfica permiten al usuario saber el momento exacto en que llegó una carta o paquete.
+- Estado de la luz interior: Indica si la iluminación LED interna está activa, lo cual ocurre automáticamente al detectar la apertura de la puerta o la presencia de cartas.
 ### Tiempo meteorológico
-- Temperatura:
-- Humedad:
-- Ciudad:
-- Estado:
+- Temperatura: Visualización mediante Gauge de la temperatura actual en ºC.
+- Humedad: Visualización mediante Gauge del porcentaje de humedad relativa.
+- Ciudad: Campo de texto indicando la localización monitorizada (A Coruña).
+- Estado: Descripción textual del clima actual (en el ejemplo, "").
