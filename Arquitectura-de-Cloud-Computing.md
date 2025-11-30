@@ -34,7 +34,9 @@ Se ha desplegado en una instancia de Node-RED alojada en FlowFuse que se encarga
 - Monitorear el estado de la puerta y, en caso de que permanezca abierta demasiado tiempo (5 minutos es el tiempo establecido), generar un aviso automático.
 
 ### Capa de Nodos IoT
-En esta parte del proyecto, no ha sido posible la creación de una cuenta en la plataforma MyDevices. Por ello, y tal como se sugiere en el anexo del enunciado de la práctica, se ha implementado una simulación de la capa física que emula el comportamiento de los sensores reales del buzón mediante la generación aleatoria de valores en los nodos de función.
+En esta parte del proyecto, no ha sido posible la creación de una cuenta en la plataforma MyDevices. Por ello, y tal como se sugiere en el anexo del enunciado de la práctica, se ha implementado una simulación de la capa física que emula el comportamiento de los sensores reales del buzón mediante la generación aleatoria de valores en los nodos de función. Esto se puede observar en la imagen posterior.
+
+![Capa de Nodos IoT](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/alternativa-MyDevices.png)
 
 Los valores generados que se utilizan en el Dashboard y, por tanto, que más destacan son: 
 - La contraseña para abrir el buzón, que posteriormente se hace una operación de comparación con la contraseña esperada para abrir o no el buzón.
