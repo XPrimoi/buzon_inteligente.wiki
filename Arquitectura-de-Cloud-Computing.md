@@ -28,15 +28,28 @@ Engloba a todos los usuarios que pueden interactuar con el buzón, de forma fís
 ## Implementación
 
 ### Capa Cloud
-...FlowFuse+Node-RED...
+Se ha desplegado en una instancia de Node-RED alojada en FlowFuse que se encarga de las siguientes tareas:
+- Recibir los datos en crudo de los sensores y procesarlos para obtener información útil para el usuario.
+- Gestionar la seguridad del buzón validando la contraseña introducida mediante una función de comparación y gestionando el contador de aperturas utilizando variables de contexto (context.get/set).
+- Monitorear el estado de la puerta y, en caso de que permanezca abierta demasiado tiempo (5 minutos es el tiempo establecido), generar un aviso automático.
 
 ### Capa de Nodos IoT
-...MyDevices...
+En esta parte del proyecto, no ha sido posible la creación de una cuenta en la plataforma MyDevices. Por ello, y tal como se sugiere en el anexo del enunciado de la práctica, se ha implementado una simulación de la capa física que emula el comportamiento de los sensores reales del buzón mediante la generación aleatoria de valores en los nodos de función.
+
+Los valores generados que se utilizan en el Dashboard y, por tanto, que más destacan son: 
+- La contraseña para abrir el buzón, que posteriormente se hace una operación de comparación con la contraseña esperada para abrir o no el buzón.
+- La presión que ejercen las cartas en el buzón.
+- La apertura superior, encargada de informar si la ranura por donde introducir cartas está abierta o cerrada y se usa para contabilizar el número de veces que se han introducido cartas.
+- La apertura inferior, encargada de informar si el buzón está cerrado o abierto (la puerta de recolección del correo) y en caso de que esté abierta mucho tiempo, se generará un aviso automático.
+- El encendido de un LED, que en el proyecto real servirá como información al usuario del estado en el que se encuentra el sistema.
 
 ### Comunicación entre capas
-...Mosquitto MQTT...
+La interconexión entre la capa de nodos y la nube se realiza mediante el protocolo MQTT, utilizando el broker público test.mosquitto.org. Se ha definido una jerarquía de tópicos específica para organizar el tráfico de datos que siguen el patrón `NAPIoT2025/buzonInteligente/[dato_a_transmitir]`. Teniendo de referencia los valores que se generan en el apartado anterior, se definen los siguientes tópicos: `NAPIoT2025/buzonInteligente/presion` para la elemetría de peso, `NAPIoT2025/buzonInteligente/apertura_superior` para el estado de la ranura de cartas, `NAPIoT2025/buzonInteligente/apertura_inferior` para el estado del servo de la puerta, `NAPIoT2025/buzonInteligente/contrasenas` para el envío de intentos de acceso y `NAPIoT2025/buzonInteligente/white` para el estado del LED.
+
+
 
 ## Integración con Open Weather Map
+El sistema realiza peticiones periódicas a la API de OpenWeatherMap para obtener las condiciones meteorológicas de A Coruña, filtrando los datos de temperatura, humedad y descripción del cielo para mostrarlos en el Dashboard e informar sobre posibles condiciones adversas (lluvia) que puedan afectar al correo.
 
 ## Dashboard
 ![Dashboard](https://github.com/user-attachments/assets/b8b3a371-a225-4e38-ba90-3a421b87c779)
