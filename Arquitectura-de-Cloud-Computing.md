@@ -42,7 +42,7 @@ Los valores generados que se utilizan en el Dashboard y, por tanto, que más des
 - La contraseña para abrir el buzón, que posteriormente se hace una operación de comparación con la contraseña esperada para abrir o no el buzón.
 - La presión que ejercen las cartas en el buzón.
 - La apertura superior, encargada de informar si la ranura por donde introducir cartas está abierta o cerrada y se usa para contabilizar el número de veces que se han introducido cartas.
-- La apertura inferior, encargada de informar si el buzón está cerrado o abierto (la puerta de recolección del correo) y en caso de que esté abierta mucho tiempo, se generará un aviso automático.
+- La apertura inferior, simula el comportamiento de un servomotor y se encargada de informar si el buzón está cerrado o abierto (la puerta de recolección del correo) y en caso de que esté abierta (más de 90º) mucho tiempo, se generará un aviso automático.
 - El encendido de un LED, que en el proyecto real servirá como información al usuario del estado en el que se encuentra el sistema.
 
 ### Comunicación entre capas
