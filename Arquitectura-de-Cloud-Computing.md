@@ -23,7 +23,7 @@ Engloba al software de gestión FlowFuse y los servicios IoT remotos basados en 
 ### Capa de Usuario
 Engloba a todos los usuarios que pueden interactuar con el buzón, de forma física o remota:
 - Los usuarios físicos son los usuarios que pueden interactuar de directamente con los dispositivos IoT del buzón: apertura de la lengueta, bloqueo o desbloqueo, recogida de cartas/paquetes, etc.
-- Los usuarios remotos son los usuarios que pueden interactuar de forma indirecta con los dispositivos IoT del buzón![alt](url): bloqueo o desbloqueo remoto, comprobación de presencia de cartas/paquetes, etc.
+- Los usuarios remotos son los usuarios que pueden interactuar de forma indirecta con los dispositivos IoT del buzón: bloqueo o desbloqueo remoto, comprobación de presencia de cartas/paquetes, etc.
 
 ## Implementación
 
