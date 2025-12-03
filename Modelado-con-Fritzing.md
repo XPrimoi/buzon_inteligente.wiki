@@ -2,14 +2,26 @@
 
 ## Sensor Keypad 4x4
 
-Este elemento es una modificación de uno ya existente. El diseño original se puede encontrar en [[https://fritzing.org/projects/4x4-membrane-keypad-analog-in]]. Se ha adaptado el diseño de PCB para adaptarlo a nuestras necesidades, pues no contenía las conexiones necesarias.
+El diseño del Keypad 4x4 es una modificación de otro diseño obtenido de la red. El diseño original se puede encontrar en [[https://fritzing.org/projects/4x4-membrane-keypad-analog-in]]. Se ha modificado el diseño de PCB para adaptarlo a nuestras necesidades, pues no contenía las conexiones necesarias.
 
-![Diseño de placa del keypad](placa_keypad.png)
-![Diseño esquemático del keypad](esquematico_keypad.png)
-![Diseño de PCB del keypad](pcb_keypad.png)
+| Placa | Esquemático | PCB |
+| ----- | ----------- | --- |
+| ![Diseño de placa del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/placa_keypad.png) | ![Diseño esquemático del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/esquematico_keypad.png) | ![Diseño de PCB del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/pcb_keypad.png) |
 
 ## Servomotor
 
+| Placa | Esquemático | PCB |
+| ----- | ----------- | --- |
+| ![Diseño de placa del servomotor]() | ![Diseño esquemático del servomotor](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/esquematico_servo.png) | ![Diseño de PCB del servomotor](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/pcb_servo.png) |
+
 ## Sensores Infrarrojos
 
+| Placa | Esquemático | PCB |
+| ----- | ----------- | --- |
+| ![Diseño de placa de los sensores de infrarrojos]() | ![Diseño esquemático de los sensores de infrarrojos]() | ![Diseño de PCB de los sensores de infrarrojos]() |
+
 ## Sensor RFID
+
+| Placa | Esquemático | PCB |
+| ----- | ----------- | --- |
+| ![Diseño de placa del sensor RFID]() | ![Diseño esquemático del sensor RFID]() | ![Diseño de PCB del sensor RFID]() |
