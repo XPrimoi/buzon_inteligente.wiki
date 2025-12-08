@@ -24,4 +24,4 @@ El diseño del Keypad 4x4 es una modificación de otro diseño obtenido de la re
 
 | Placa | Esquemático | PCB |
 | ----- | ----------- | --- |
-| ![Diseño de placa del sensor RFID]() | ![Diseño esquemático del sensor RFID]() | ![Diseño de PCB del sensor RFID]() |
+| ![Diseño de placa del sensor RFID](https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/proto_rfid.png) | ![Diseño esquemático del sensor RFID](https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/schem_rfid.png) | ![Diseño de PCB del sensor RFID](https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/pcb_rfid.png) |
