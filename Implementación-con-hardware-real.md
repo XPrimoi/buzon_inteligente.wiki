@@ -21,7 +21,7 @@ En la siguiente imagen se puede observar que el servo dispone de tres cables con
 
 En el archivo `xabier/codigo_servo.ino`, se especifica el código que se ejecuta la placa para mover el servomotor. En este fichero se puede observar cómo se recicla el código facilitado en el apartado de "Envío de comandos dende o Cloud ao nodo IoT" en el enunciado de la práctica para el manejo de este actuador.
 
-La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simular que se ha activado un mecanismo de apertura de puerta), el servo gire 180º para abrir la puerta, y si se vuelve a pulsar, el servo vuelva a los 0º. Para ello, se ha añadido la librería `Servo.h` con ella, se declara una variable de tipo `Servo` y se indica el pin de señal con la función `servo.attach()`. Dentro de `loop()` se añaden las funciones `servo.write(180)` cuando el botón se encuentra activo (valor 1) y `servo.write(0)` cuando el botón no está activo (valor 0). Estas funciones se encargan de girar el sensor a los grados indicados. 
+La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simular que se ha activado un mecanismo de apertura de puerta), el servo gire 180º para abrir la puerta, y si se vuelve a pulsar, el servo vuelva a los 0º. Para ello, se ha añadido la librería `Servo.h` con ella, se declara una variable de tipo `Servo` y se indica el pin de señal con la función `servo.attach()`. Dentro de la función `callback()` se añaden las funciones `servo.write(180)` cuando el botón se encuentra activo (valor 1) y `servo.write(0)` cuando el botón no está activo (valor 0). Estas funciones se encargan de girar el sensor a los grados indicados. 
 
 ![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/hardware_servo.png)
 
