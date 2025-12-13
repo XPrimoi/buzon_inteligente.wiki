@@ -17,6 +17,13 @@ Para proporcionar una realimentación al usuario, el programa escucha constantem
 Para finalizar, puede darse el caso que el usuario o otra persona empiece a introducir un código pero no llegue a enviarlo, por lo que es necesario eliminarlo para que cuando se intente introducir un código en el futuro, no quede el código incompleto esperando a ser enviado. Para solucionar esta problemática, el código tiene un tiempo límite entre pulsaciones. Si el tiempo límite se supera, el código actual se borra por completo y se ilumina el led de color azul para informar al usuario de que tiene que introducir el código otra vez.
 
 ## Servomotor
+En la siguiente imagen se puede observar que el servo dispone de tres cables conectados directamente a la placa. El cable de tierra, está conectado al pin GND de la placa, mientras que el de señal se conecta al GPIO10 y el de alimentación, se conecta al pin VCC, se conecta a este pin y no al de 3V3 debido a que el servo necesita al menos 5V para su correcto funcionamiento.
+
+En el archivo `xabier/codigo_servo.ino`, se especifica el código que se ejecuta la placa para mover el servomotor. En este fichero se puede observar cómo se recicla el código facilitado en el apartado de "Envío de comandos dende o Cloud ao nodo IoT" en el enunciado de la práctica para el manejo de este actuador.
+
+La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simular que se ha activado un mecanismo de apertura de puerta), el servo gire 180º para abrir la puerta, y si se vuelve a pulsar, el servo vuelva a los 0º. Para ello, se ha añadido la librería `Servo.h` con ella, se declara una variable de tipo `Servo` y se indica el pin de señal con la función `servo.attach()`. Dentro de `loop()` se añaden las funciones `servo.write(180)` cuando el botón se encuentra activo (valor 1) y `servo.write(0)` cuando el botón no está activo (valor 0). Estas funciones se encargan de girar el sensor a los grados indicados. 
+
+![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/hardware_servo.png)
 
 ## Sensor RFID
 ![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_conexion_real.jpg)
