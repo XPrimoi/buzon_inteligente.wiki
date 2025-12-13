@@ -6,7 +6,7 @@ El diseño del Keypad 4x4 es una modificación de otro diseño obtenido de la re
 
 | Placa | Esquemático | PCB |
 | ----- | ----------- | --- |
-| ![Diseño de placa del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/placa_keypad.png) | ![Diseño esquemático del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/esquematico_keypad.png) | ![Diseño de PCB del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/pcb_keypad.png) |
+| ![Diseño de placa del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/placa_keypad.png) | ![Diseño esquemático del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/esquematico_keypad.png) | ![Diseño de PCB del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/pcb_keypad.png) |
 
 ## Servomotor
 
@@ -18,9 +18,7 @@ El diseño del Keypad 4x4 es una modificación de otro diseño obtenido de la re
 
 | Placa | Esquemático | PCB |
 | ----- | ----------- | --- |
-| ![Diseño de placa de los sensores de infrarrojos](https://github.com/user-attachments/assets/aa4d612c-8062-49da-bfa8-a887ab755d8a) | ![Diseño esquemático de los sensores de infrarrojos](https://github.com/user-attachments/assets/16d5d579-79d1-483a-80b7-b1b1f60e4742) | ![Diseño de PCB de los sensores de infrarrojos](https://github.com/user-attachments/assets/4826adfd-e00c-4079-b3a6-99553962d2ad) |
-
-
+| ![Diseño de placa de los sensores de infrarrojos]() | ![Diseño esquemático de los sensores de infrarrojos]() | ![Diseño de PCB de los sensores de infrarrojos]() |
 
 ## Sensor RFID
 
