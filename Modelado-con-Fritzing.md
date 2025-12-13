@@ -6,7 +6,7 @@ El diseño del Keypad 4x4 es una modificación de otro diseño obtenido de la re
 
 | Placa | Esquemático | PCB |
 | ----- | ----------- | --- |
-| ![Diseño de placa del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/placa_keypad.png) | ![Diseño esquemático del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/esquematico_keypad.png) | ![Diseño de PCB del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/images/pcb_keypad.png) |
+| ![Diseño de placa del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/placa_keypad.png) | ![Diseño esquemático del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/esquematico_keypad.png) | ![Diseño de PCB del keypad](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/pcb_keypad.png) |
 
 ## Servomotor
 
