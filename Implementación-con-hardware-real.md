@@ -6,4 +6,4 @@
 
 ## Sensor RFID
 
-## Sensores IR
+## Sensores Infrarrojos
