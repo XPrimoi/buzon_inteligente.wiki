@@ -2,6 +2,20 @@
 
 ## Sensor Keypad 4x4
 
+![Keypad y led RGB en hardware real](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/keypad_rgb_hardware.jpg)
+
+En la implementación del funcionamiento del keypad se hace uso de [una librería externa proporcionada por Mark Stanley y Alexander Brevig](https://github.com/Nullkraft/Keypad) que nos permite simplificar el proceso de obtención de pulsaciones, abstrayendo el proceso de pooling de las teclas.
+
+El keypad 4x4 cuenta con teclas numéricas del `0` al `9`, teclas alfabéticas de la `A` hasta la `D` y las teclas `*` y `#`.
+
+La implementación gestiona la entrada de pulsaciones realizadas por el usuario, guardando el código que se introduce hasta un máximo de longitud. Al ser necesario saber cuando un usuario ha terminado de introducir un código, la tecla `#` funciona como una tecla de _enviar código_, haciendo una solicitud de apertura cuando se pulsa. El usuario también puede necesitar borrar, al equivocarse en una pulsación, por lo cual la tecla `*` funciona como una tecla de _borrar todo_, permitiendo al usuario empezar de cero. En el caso de que el código introducido alcance la longitud máxima, el led se ilumina de color ámbar para informar al usuario de este suceso y que pueda actuar acorde.
+
+El código introducido es enviado al tópico MQTT `NAPIoT2025/buzonInteligente/keypad/codigo`, cuyo mensaje será leído por la instancia de Node-RED, donde comprobará si el código es correcto, y devolverá la resolución con un booleano mediante un mensaje al tópico MQTT `NAPIoT2025/buzonInteligente/keypad/codigo/check`. Adicionalmente, se enviará una notificación al dashboard de FlowFuse con la resolución.
+
+Para proporcionar una realimentación al usuario, el programa escucha constantemente el tópico MQTT de resoluciones de códigos `NAPIoT2025/buzonInteligente/keypad/codigo/check` para que cuando se reciba una resolución, se ilumine un led RGB acorde a la resolución recibida. Si el código es correcto y el buzón se ha abierto, el led se ilumina de color verde. Si el **código es incorrecto**, se ilumina de color rojo.
+
+Para finalizar, puede darse el caso que el usuario o otra persona empiece a introducir un código pero no llegue a enviarlo, por lo que es necesario eliminarlo para que cuando se intente introducir un código en el futuro, no quede el código incompleto esperando a ser enviado. Para solucionar esta problemática, el código tiene un tiempo límite entre pulsaciones. Si el tiempo límite se supera, el código actual se borra por completo y se ilumina el led de color azul para informar al usuario de que tiene que introducir el código otra vez.
+
 ## Servomotor
 
 ## Sensor RFID
