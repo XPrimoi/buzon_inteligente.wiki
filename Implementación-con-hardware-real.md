@@ -26,10 +26,17 @@ La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simula
 ![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/hardware_servo.png)
 
 ## Sensor RFID
+
+La implementación en un entorno real se realiza mediante la programación de un código arduino (disponible en `andre/rfid_napiot/rfid_napiot.ino`).
+Se trabaja con la librería `MFRC522` para la simplificación de la implementación, ya que contiene diversas funciones para el control del receptor rfid.
+
+Este código se basa en un sistema de desbloqueo de la puerta del buzón mediante el uso de un receptor rfid, este receptor permite obtener el código de una tarjeta rfid, este código es "único" por cada tarjeta, por lo que se puede añadir un sistema que permita la gestión de usuarios (de tarjetas).
+
+De forma simple, el código permite la gestión de usuarios mediante una tarjeta maestra (la cual conocemos su identificación), para que en caso de acercar la tarjeta maestra, se pueda registrar un usuario o eliminarlo. En caso de estar en este modo, se puede encender un led de un color en específico para poder conocer que el dispositivo está en modo de registro.
+
+Una vez con una tarjeta registrada, y en el modo de uso normal, al acercar una tarjeta rfid correcta se envía mediante el topic que la tarjeta es una de las que están registradas en el sistema, de forma que se puede proceder a una posterior apertura de la puerta, en caso contrario, si se acerca una tarjeta incorrecta, se envía un aviso informando de que la tarjeta no es válida al topic `NAPIoT2025/buzonInteligente/rfid`.
+
 ![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_conexion_real.jpg)
-Se presenta un código arduino (en `andre/rfid_napiot`) que primero se configura la conexión wifi para poder conectarse al broker Mosquitto, para poder publicar o subscribirse a un tópic.
-Junto con ello se trabaja en un sistema de guardado de información para poder añadir o eliminar dispositivos rfid, para ello, se guarda el código de una tarjeta rfid como tarjeta maestra, esta permite guardar o eliminar otros tipos de tarjetas rfid, para tener un sistema multiusuario en el buzón. 
-Al pasar al modo de uso normal, si se acerca una tarjeta correcta se envía por el tópic que la tarjeta es una de las admitidas en el sistema, y si es errónea se envia un aviso de error al tópic `NAPIoT2025/buzonInteligente/rfid`.
 
 ## Sensores Infrarrojos
 En las imágenes se presenta un montaje para conectar sensores infrarrojos a una placa de desarrollo Firebeetle 2 ESP32-S3. 
