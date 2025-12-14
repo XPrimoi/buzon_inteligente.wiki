@@ -73,4 +73,7 @@ La segunda imagen muestra la conexión de los sensores en la protoboard: dos mó
 </
 
 
+Respecto a la implementación, la cual se encuentra en el archivo [ir_mqtt.ino](https://github.com/XPrimoi/buzon_inteligente/blob/main/alicia/p2/ir_mqtt.ino), cuando el usuario pulsa el botón en FlowFuse para introducir una carta, se envía un mensaje al topic MQTT NAPIoT2025/buzonInteligente/ir/event. El nodo ESP32 recibe ese mensaje, incrementa la variable cartaCount (contador de cartas) y publica un mensaje de estado en el topic NAPIoT2025/buzonInteligente/ir/status. Ese mensaje es el que se muestra en el dashboard, indicando la hora de la última carta y el número total de cartas introducidas.
+
+Además, el propio ESP32 publica cada 2 segundos la lectura del sensor receptor infrarrojo en el mismo topic NAPIoT2025/buzonInteligente/ir/event. Esto significa que tanto los mensajes enviados por el botón en FlowFuse como las lecturas periódicas del sensor pueden activar el procesamiento local y actualizar el contador.
 
