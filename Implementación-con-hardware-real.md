@@ -19,13 +19,14 @@ Para finalizar, puede darse el caso que el usuario o otra persona empiece a intr
 ## Servomotor
 En la siguiente imagen se puede observar que el servo dispone de tres cables conectados directamente a la placa. El cable de tierra, está conectado al pin GND de la placa, mientras que el de señal se conecta al GPIO10 y el de alimentación, se conecta al pin VCC, se conecta a este pin y no al de 3V3 debido a que el servo necesita al menos 5V para su correcto funcionamiento.
 
-En el archivo `xabier/codigo_servo.ino`, se especifica el código que se ejecuta la placa para mover el servomotor. En este fichero se puede observar cómo se recicla el código facilitado en el apartado de "Envío de comandos dende o Cloud ao nodo IoT" en el enunciado de la práctica para el manejo de este actuador.
-
-La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simular que se ha activado un mecanismo de apertura de puerta), se publica el valor de dicho botón en el topic `NAPIoT2025/buzonInteligente/puerta/servo` de MQTT, el cual la placa lo lee y hace que el servo gire 180º para abrir la puerta. Si se vuelve a pulsar el botón, el servo vuelva a los 0º. Para ello, se ha añadido la librería `Servo.h` con ella, se declara una variable de tipo `Servo` y se indica el pin de señal con la función `servo.attach()`. Dentro de la función `callback()` se añaden las funciones `servo.write(180)` cuando el botón se encuentra activo (valor 1) y `servo.write(0)` cuando el botón no está activo (valor 0). Estas funciones se encargan de girar el sensor a los grados indicados.
-
-Además, en la función `loop()`, la placa publica en el topic `NAPIoT2025/buzonInteligente/servoAngulo` de MQTT el ángulo del servo siempre que este cambia de ángulo, y este valor se muestra en el Dashboard de FlowFuse en forma de gráfica Gauge, apoyado con mensajes del estado de la puerta (cerrada o abierta) y una alarma en caso de que quede abierta demasiado tiempo. La comprobación del cambio de ángulo que causa la publicación del mensaje se ejecuta cada 50 milisegundo para evitar rebotes si el sensor es ruidoso. Además esta espera se hace con la función `millis()` para evitar una espera activa que afecte a la tarea de apertura/cierre de la puerta.
-
 ![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/hardware_servo.png)
+
+En el archivo `xabier/codigo_servo.ino`, se especifica el código que se ejecuta la placa para mover el servomotor. En este fichero se puede observar cómo se recicla el código facilitado en el apartado de _Envío de comandos dende o Cloud ao nodo IoT_ en el enunciado de la práctica para el manejo de este actuador.
+
+La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simular que se ha activado un mecanismo de apertura de puerta), se publique el valor de dicho botón en el topic `NAPIoT2025/buzonInteligente/puerta/servo` de MQTT, el cual la placa lo lee y hace que el servo gire 180º para abrir la puerta. Si se vuelve a pulsar el botón, el servo vuelva a los 0º. Para ello, se ha añadido la librería `Servo.h` con ella, se declara una variable de tipo `Servo` y se indica el pin de señal con la función `servo.attach()`. Dentro de la función `callback()` se añaden las funciones `servo.write(180)` cuando el botón se encuentra activo (valor 1) y `servo.write(0)` cuando el botón no está activo (valor 0). Estas funciones se encargan de girar el sensor a los grados indicados.
+
+Además, en la función `loop()`, la placa publica en el topic `NAPIoT2025/buzonInteligente/servoAngulo` de MQTT el ángulo del servo siempre que este cambia de ángulo. Este valor se muestra en el Dashboard de FlowFuse en forma de gráfica Gauge, apoyado con mensajes del estado de la puerta (cerrada o abierta) y una alarma en caso de que quede abierta demasiado tiempo. La comprobación del cambio de ángulo que causa la publicación del mensaje se ejecuta cada 50 milisegundo para evitar rebotes si el sensor es ruidoso. Además esta espera se hace con la función `millis()` para evitar una espera activa que afecte a la tarea de apertura/cierre de la puerta.
+
 
 ## Sensor RFID
 
