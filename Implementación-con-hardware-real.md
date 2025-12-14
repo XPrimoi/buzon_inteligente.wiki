@@ -1,8 +1,9 @@
 # Implementación con hardware real
 
 ## Sensor Keypad 4x4
-
-![Keypad y led RGB en hardware real](https://github.com/XPrimoi/buzon_inteligente/blob/main/martin/keypad_rgb_hardware.jpg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XPrimoi/buzon_inteligente/main/martin/keypad_rgb_hardware.jpg" width="500" alt="Keypad y led RGB en hardware real"
+</p>
 
 En la implementación del funcionamiento del keypad se hace uso de [una librería externa proporcionada por Mark Stanley y Alexander Brevig](https://github.com/Nullkraft/Keypad) que nos permite simplificar el proceso de obtención de pulsaciones, abstrayendo el proceso de pooling de las teclas.
 
@@ -19,14 +20,15 @@ Para finalizar, puede darse el caso que el usuario o otra persona empiece a intr
 ## Servomotor
 En la siguiente imagen se puede observar que el servo dispone de tres cables conectados directamente a la placa. El cable de tierra, está conectado al pin GND de la placa, mientras que el de señal se conecta al GPIO10 y el de alimentación, se conecta al pin VCC, se conecta a este pin y no al de 3V3 debido a que el servo necesita al menos 5V para su correcto funcionamiento.
 
-![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/hardware_servo.png)
+<p align="center">
+  <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/hardware_servo.png" width="500" alt="Sensor Keypad 4x4"
+</p>
 
 En el archivo `xabier/codigo_servo.ino`, se especifica el código que se ejecuta la placa para mover el servomotor. En este fichero se puede observar cómo se recicla el código facilitado en el apartado de _Envío de comandos dende o Cloud ao nodo IoT_ en el enunciado de la práctica para el manejo de este actuador.
 
 La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simular que se ha activado un mecanismo de apertura de puerta), se publique el valor de dicho botón en el topic `NAPIoT2025/buzonInteligente/puerta/servo` de MQTT, el cual la placa lo lee y hace que el servo gire 180º para abrir la puerta. Si se vuelve a pulsar el botón, el servo vuelva a los 0º. Para ello, se ha añadido la librería `Servo.h` con ella, se declara una variable de tipo `Servo` y se indica el pin de señal con la función `servo.attach()`. Dentro de la función `callback()` se añaden las funciones `servo.write(180)` cuando el botón se encuentra activo (valor 1) y `servo.write(0)` cuando el botón no está activo (valor 0). Estas funciones se encargan de girar el sensor a los grados indicados.
 
 Además, en la función `loop()`, la placa publica en el topic `NAPIoT2025/buzonInteligente/servoAngulo` de MQTT el ángulo del servo siempre que este cambia de ángulo. Este valor se muestra en el Dashboard de FlowFuse en forma de gráfica Gauge, apoyado con mensajes del estado de la puerta (cerrada o abierta) y una alarma en caso de que quede abierta demasiado tiempo. La comprobación del cambio de ángulo que causa la publicación del mensaje se ejecuta cada 50 milisegundo para evitar rebotes si el sensor es ruidoso. Además esta espera se hace con la función `millis()` para evitar una espera activa que afecte a la tarea de apertura/cierre de la puerta.
-
 
 ## Sensor RFID
 
@@ -39,7 +41,9 @@ De forma simple, el código permite la gestión de usuarios mediante una tarjeta
 
 Una vez con una tarjeta registrada, y en el modo de uso normal, al acercar una tarjeta rfid correcta se envía mediante el topic que la tarjeta es una de las que están registradas en el sistema, de forma que se puede proceder a una posterior apertura de la puerta, en caso contrario, si se acerca una tarjeta incorrecta, se envía un aviso informando de que la tarjeta no es válida al topic `NAPIoT2025/buzonInteligente/rfid`.
 
-![alt](https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_conexion_real.jpg)
+<p align="center">
+  <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_conexion_real.jpg" width="500" alt="Sensor RFID"
+</p>
 
 ## Sensores Infrarrojos
 En las imágenes se presenta un montaje para conectar sensores infrarrojos a una placa de desarrollo Firebeetle 2 ESP32-S3. 
@@ -49,29 +53,21 @@ La segunda imagen muestra la conexión de los sensores en la protoboard: dos mó
 * La línea negativa (-) de la protoboard se conecta al -.
 * El pin S del emisor se conecta al GPIO 5 y el pin S del receptor al GPIO 4.
 
-<table style="width:100%; table-layout:fixed;">
-  <tr>
-    <td style="width:50%; vertical-align:top; padding-left:12px;">
-      <figure style="margin:0; text-align:center;">
-        <img
-          src="https://github.com/user-attachments/assets/ac6432e5-b622-48b5-bb5c-2d087fe14b98"
-          alt="Placa Firebeetle 2 ESP32-S3"
-           <em>Figura 1. Placa Firebeetle 2 ESP32-S3</em>
-        </figcaption>
-      </figure>
-    </td>
-    <td style="width:50%; vertical-align:top; padding-right:12px;">
-      <figure style="margin:0; text-align:center;">
-        <img
-          src="https://github.com/user-attachments/assets/6cf69cab-9c8a-47fa-bcf8-bb2d23c68803"
-          alt="Sensores Infrarrojos"
-         <em>Figura 2: Sensores Infrarrojos</em>
-        </figcaption>
-      </figure>
-    </td>
-  </tr>
-</
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/ac6432e5-b622-48b5-bb5c-2d087fe14b98" 
+    alt="Placa Firebeetle 2 ESP32-S3" 
+    width="500">
+</p>
+<p align="center"><em>Figura 1. Placa Firebeetle 2 ESP32-S3</em></p>
 
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/6cf69cab-9c8a-47fa-bcf8-bb2d23c68803" 
+    alt="Sensores Infrarrojos" 
+    height="300">
+</p>
+<p align="center"><em>Figura 2. Sensores Infrarrojos</em></p>
 
 Respecto a la implementación, la cual se encuentra en el archivo [ir_mqtt.ino](https://github.com/XPrimoi/buzon_inteligente/blob/main/alicia/p2/ir_mqtt.ino), cuando el usuario pulsa el botón en FlowFuse para introducir una carta, se envía un mensaje al topic MQTT NAPIoT2025/buzonInteligente/ir/event. El nodo ESP32 recibe ese mensaje, incrementa la variable cartaCount (contador de cartas) y publica un mensaje de estado en el topic NAPIoT2025/buzonInteligente/ir/status. Ese mensaje es el que se muestra en el dashboard, indicando la hora de la última carta y el número total de cartas introducidas.
 <img width="971" height="194" alt="dashboard flow fuse" src="https://github.com/user-attachments/assets/5fb6bced-a882-4bf1-86e4-ef1a5585bae6" />
