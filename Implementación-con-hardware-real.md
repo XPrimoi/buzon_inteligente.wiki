@@ -1,5 +1,3 @@
-# Implementación con hardware real
-
 ## Sensor Keypad 4x4
 <p align="center">
   <img src="https://raw.githubusercontent.com/XPrimoi/buzon_inteligente/main/martin/keypad_rgb_hardware.jpg" width="500" alt="Keypad y led RGB en hardware real"
