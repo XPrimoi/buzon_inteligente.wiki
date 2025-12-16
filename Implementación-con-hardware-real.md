@@ -68,11 +68,13 @@ Una vez con una tarjeta registrada, y en el modo de uso normal, al acercar una t
 ### Implementación de funcionalidad en Node-RED
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d0312316-e703-4702-bc05-7236aa79a678" alt="Nodos en Node-RED">
+  <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_debug.png" alt="Nodos en Node-RED">
 </p>
 <p align="center">
   <img src="" alt="Salidas de debug">
 </p>
+
+
 
 ## Sensores Infrarrojos
 En las imágenes se presenta un montaje para conectar sensores infrarrojos a una placa de desarrollo Firebeetle 2 ESP32-S3. 
