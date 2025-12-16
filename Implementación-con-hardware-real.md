@@ -67,7 +67,7 @@ Una vez con una tarjeta registrada, y en el modo de uso normal, al acercar una t
 ### Implementación de funcionalidad en Node-RED
 
 <p align="center">
-  <img src="" alt="Nodos en Node-RED">
+  <img src="https://github.com/user-attachments/assets/d0312316-e703-4702-bc05-7236aa79a678" alt="Nodos en Node-RED">
 </p>
 <p align="center">
   <img src="" alt="Salidas de debug">
