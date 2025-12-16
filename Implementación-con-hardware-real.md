@@ -28,6 +28,7 @@ Para finalizar, puede darse el caso que el usuario o otra persona empiece a intr
 </p>
 
 ## Servomotor
+
 En la siguiente imagen se puede observar que el servo dispone de tres cables conectados directamente a la placa. El cable de tierra, está conectado al pin GND de la placa, mientras que el de señal se conecta al GPIO10 y el de alimentación, se conecta al pin VCC, se conecta a este pin y no al de 3V3 debido a que el servo necesita al menos 5V para su correcto funcionamiento.
 
 <p align="center">
@@ -46,7 +47,7 @@ Por último, en la función `loop()`, la placa publica en el topic `NAPIoT2025/b
   <img src="https://github.com/user-attachments/assets/131534c8-3acd-42f9-9e46-b3fdbe7ca443" alt="Nodos en Node-RED">
 </p>
 <p align="center">
-  <img src="" alt="Salidas de debug">
+  <img src="https://github.com/user-attachments/assets/dd7f93a3-e053-4275-a12c-19d895a0b4bf" alt="Salidas de debug">
 </p>
 
 ## Sensor RFID
