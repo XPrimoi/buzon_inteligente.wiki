@@ -24,7 +24,7 @@ Para finalizar, puede darse el caso que el usuario o otra persona empiece a intr
   <img src="https://github.com/user-attachments/assets/a1253e01-9e2a-4c1f-ae1e-23c42b65e2fa" alt="Nodos en Node-RED">
 </p>
 <p align="center">
-  <img src="" alt="Salidas de debug">
+  <img src="https://github.com/user-attachments/assets/6543ecdd-f27c-4293-b419-58e1158bd909" alt="Salidas de debug">
 </p>
 
 ## Servomotor
