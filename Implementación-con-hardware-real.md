@@ -116,5 +116,5 @@ Además, el propio ESP32 publica cada 2 segundos la lectura del sensor receptor 
   <img src="https://github.com/user-attachments/assets/cac606a4-c198-4ba7-96cb-9a91c91a95a4" alt="Nodos en Node-RED">
 </p>
 <p align="center">
-  <img src="" alt="Salidas de debug">
+  <img src="https://github.com/user-attachments/assets/721f9dcf-bd6b-4284-a23e-0ebab7459519" alt="Salidas de debug">
 </p>
