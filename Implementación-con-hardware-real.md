@@ -1,11 +1,14 @@
+# Implementación con hardware real
+
 ## Sensor Keypad 4x4
+
+El keypad 4x4 cuenta con teclas numéricas del `0` al `9`, teclas alfabéticas de la `A` hasta la `D` y las teclas `*` y `#`.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/XPrimoi/buzon_inteligente/main/martin/keypad_rgb_hardware.jpg" width="500" alt="Keypad y led RGB en hardware real"
 </p>
 
 En la implementación del funcionamiento del keypad se hace uso de [una librería externa proporcionada por Mark Stanley y Alexander Brevig](https://github.com/Nullkraft/Keypad) que nos permite simplificar el proceso de obtención de pulsaciones, abstrayendo el proceso de pooling de las teclas.
-
-El keypad 4x4 cuenta con teclas numéricas del `0` al `9`, teclas alfabéticas de la `A` hasta la `D` y las teclas `*` y `#`.
 
 La implementación gestiona la entrada de pulsaciones realizadas por el usuario, guardando el código que se introduce hasta un máximo de longitud. Al ser necesario saber cuando un usuario ha terminado de introducir un código, la tecla `#` funciona como una tecla de _enviar código_, haciendo una solicitud de apertura cuando se pulsa. El usuario también puede necesitar borrar, al equivocarse en una pulsación, por lo cual la tecla `*` funciona como una tecla de _borrar todo_, permitiendo al usuario empezar de cero. En el caso de que el código introducido alcance la longitud máxima, el led se ilumina de color ámbar para informar al usuario de este suceso y que pueda actuar acorde.
 
@@ -14,6 +17,15 @@ El código introducido es enviado al tópico MQTT `NAPIoT2025/buzonInteligente/k
 Para proporcionar una realimentación al usuario, el programa escucha constantemente el tópico MQTT de resoluciones de códigos `NAPIoT2025/buzonInteligente/keypad/codigo/check` para que cuando se reciba una resolución, se ilumine un led RGB acorde a la resolución recibida. Si el código es correcto y el buzón se ha abierto, el led se ilumina de color verde. Si el código es incorrecto, se ilumina de color rojo.
 
 Para finalizar, puede darse el caso que el usuario o otra persona empiece a introducir un código pero no llegue a enviarlo, por lo que es necesario eliminarlo para que cuando se intente introducir un código en el futuro, no quede el código incompleto esperando a ser enviado. Para solucionar esta problemática, el código tiene un tiempo límite entre pulsaciones. Si el tiempo límite se supera, el código actual se borra por completo y se ilumina el led de color azul para informar al usuario de que tiene que introducir el código otra vez.
+
+### Implementación de funcionalidad en Node-RED
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a1253e01-9e2a-4c1f-ae1e-23c42b65e2fa" alt="Nodos en Node-RED">
+</p>
+<p align="center">
+  <img src="" alt="Salidas de debug">
+</p>
 
 ## Servomotor
 En la siguiente imagen se puede observar que el servo dispone de tres cables conectados directamente a la placa. El cable de tierra, está conectado al pin GND de la placa, mientras que el de señal se conecta al GPIO10 y el de alimentación, se conecta al pin VCC, se conecta a este pin y no al de 3V3 debido a que el servo necesita al menos 5V para su correcto funcionamiento.
@@ -28,6 +40,15 @@ La idea principal es que al pulsar un botón en el Dashboard de FlowFuse (simula
 
 Por último, en la función `loop()`, la placa publica en el topic `NAPIoT2025/buzonInteligente/servoAngulo` de MQTT el ángulo del servo siempre que este cambia de ángulo (esto se sabe comprobando el estado de la variable flag descrita previamente). Este valor se muestra en el Dashboard de FlowFuse en forma de gráfica Gauge, apoyado con mensajes del estado de la puerta (cerrada o abierta) y una alarma en caso de que quede abierta demasiado tiempo. La comprobación del cambio de ángulo que causa la publicación del mensaje se ejecuta cada 500 milisegundo para evitar que cambios de ángulo poco significaticos ocupen un valioso tiempo de procesado. Además esta espera se hace con la función `millis()` para evitar una espera activa que afecte a la tarea de apertura/cierre de la puerta.
 
+### Implementación de funcionalidad en Node-RED
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/131534c8-3acd-42f9-9e46-b3fdbe7ca443" alt="Nodos en Node-RED">
+</p>
+<p align="center">
+  <img src="" alt="Salidas de debug">
+</p>
+
 ## Sensor RFID
 
 La implementación en un entorno real se realiza mediante la programación de un código arduino (disponible en `andre/rfid_napiot/rfid_napiot.ino`).
@@ -41,6 +62,15 @@ Una vez con una tarjeta registrada, y en el modo de uso normal, al acercar una t
 
 <p align="center">
   <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_conexion_real.jpg" width="500" alt="Sensor RFID"
+</p>
+
+### Implementación de funcionalidad en Node-RED
+
+<p align="center">
+  <img src="" alt="Nodos en Node-RED">
+</p>
+<p align="center">
+  <img src="" alt="Salidas de debug">
 </p>
 
 ## Sensores Infrarrojos
@@ -79,3 +109,11 @@ Respecto a la implementación, la cual se encuentra en el archivo [ir_mqtt.ino](
 
 Además, el propio ESP32 publica cada 2 segundos la lectura del sensor receptor infrarrojo en el mismo topic NAPIoT2025/buzonInteligente/ir/event. Esto significa que tanto los mensajes enviados por el botón en FlowFuse como las lecturas periódicas del sensor pueden activar el procesamiento local y actualizar el contador.
 
+### Implementación de funcionalidad en Node-RED
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cac606a4-c198-4ba7-96cb-9a91c91a95a4" alt="Nodos en Node-RED">
+</p>
+<p align="center">
+  <img src="" alt="Salidas de debug">
+</p>
