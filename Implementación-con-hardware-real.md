@@ -68,10 +68,10 @@ Una vez con una tarjeta registrada, y en el modo de uso normal, al acercar una t
 ### Implementación de funcionalidad en Node-RED
 
 <p align="center">
-  <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_debug.png" alt="Nodos en Node-RED">
+  <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_nodered.png" alt="Nodos en Node-RED">
 </p>
 <p align="center">
-  <img src="" alt="Salidas de debug">
+  <img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/andre/rfid_debug.png" alt="Salidas de debug">
 </p>
 
 
