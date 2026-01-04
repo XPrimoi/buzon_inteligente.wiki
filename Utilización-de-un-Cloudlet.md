@@ -115,7 +115,7 @@ Todos los códigos han sido actualizados para utilizar el broker MQTT disponible
 </tr>
 <tr>
 <td align="center">
-<img src="" />
+<img src="https://github.com/user-attachments/assets/13f09bac-e9e7-4bc6-9ed5-2fff41b89071" />
 <div>Implementación en Node-RED asociada a la placa #3</div>
 </td>
 <td align="center">
