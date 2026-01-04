@@ -62,7 +62,7 @@ Todos los códigos han sido actualizados para utilizar el broker MQTT disponible
 - Los resultados del escaneo de tarjetas y etiquetas pasan a comunicarse por el tópico `buzon/rfid`.
 
 ### Sensor Keypad 4x4
-- Los códigos introducidos pasan a comunicarse por el tópico MQTT `buzon/keypad`.
+- Los códigos introducidos pasan a comunicarse por el tópico `buzon/keypad`.
 - Se ha modificado la funcionalidad de la tecla de borrado para iluminar el LED RGB de color azul cuando se pulsa. De esta forma, siempre que el código es borrado, bien manualmente o por exceder el límite de tiempo sin pulsaciones, se le comunica al usuario mediante la iluminación del LED RGB con un color azul.
 - La gestión de la iluminación del LED RGB se mueve a la placa #4, moviendo a Node-RED la lógica de iluminación según la validez del código.
 
@@ -99,3 +99,28 @@ Todos los códigos han sido actualizados para utilizar el broker MQTT disponible
 
 ### LED RGB
 - El LED RGB escucha el tópico `buzon/rgb`, al cual se envían valores que representan colores RGB. Cuando se recibe un color del tópico, el LED RGB se ilumina durante 5 segundos del color enviado, apagándose al finalizar el tiempo. Los valores de este tópico pueden ser enviados por Node-RED o por otras placas.
+
+## Implementación en el Node-RED del Cloudlet
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/f2c7a50c-e78b-4982-9013-e42e31f8dff1" />
+<div>Implementación en Node-RED asociada a la placa #1</div>
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/60aa2f51-a06f-464f-b712-7c74078f099d" />
+<div>Implementación en Node-RED asociada a la placa #2</div>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="" />
+<div>Implementación en Node-RED asociada a la placa #3</div>
+</td>
+<td align="center">
+<img src="" />
+<div>Implementación en Node-RED asociada a la placa #4</div>
+</td>
+</tr>
+</table>
