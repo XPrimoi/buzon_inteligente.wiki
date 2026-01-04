@@ -6,7 +6,7 @@ El archivo Docker Compose utilizado se ubica en `despliegue/docker/cloudlet.yml`
 
 La estructura de carpetas del servidor se compone de una carpeta raíz `napiot` que engloba las carpetas asociadas a los servicios de Mosquitto y Node-RED:
 ```
-napiot/
+napiot
 ├── mosquitto
 │   ├── config/
 │   ├── data/
