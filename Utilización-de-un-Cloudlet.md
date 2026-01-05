@@ -102,25 +102,32 @@ Todos los códigos han sido actualizados para utilizar el broker MQTT disponible
 
 ## Implementación en el Node-RED del Cloudlet
 
+### Flujos de Node-RED
 <table>
 <tr>
 <td align="center">
 <img src="https://github.com/user-attachments/assets/f2c7a50c-e78b-4982-9013-e42e31f8dff1" />
-<div>Implementación en Node-RED asociada a la placa #1</div>
+<div>Flujos asociados a la placa #1</div>
 </td>
 <td align="center">
 <img src="https://github.com/user-attachments/assets/60aa2f51-a06f-464f-b712-7c74078f099d" />
-<div>Implementación en Node-RED asociada a la placa #2</div>
+<div>Flujos asociados a la placa #2</div>
 </td>
 </tr>
 <tr>
 <td align="center">
-<img src="https://github.com/user-attachments/assets/13f09bac-e9e7-4bc6-9ed5-2fff41b89071" />
-<div>Implementación en Node-RED asociada a la placa #3</div>
+<img src="https://github.com/user-attachments/assets/53700d7b-8285-4eca-9682-c9a01def9fca" />
+<div>Flujos asociados a la placa #3</div>
 </td>
 <td align="center">
-<img src="" />
-<div>Implementación en Node-RED asociada a la placa #4</div>
+<img src="https://github.com/user-attachments/assets/156526e9-7897-4bf3-b77e-0206a4589603" />
+<div>Flujos asociados a la placa #4</div>
 </td>
 </tr>
 </table>
+
+### Dashboard
+<div align="center">
+<img src="https://github.com/user-attachments/assets/ffcd1a70-cad2-4e1f-ad7d-59c9542256e1" />
+<div>Dashboard actualizado para mostrar los nuevos datos</div>
+</div>
