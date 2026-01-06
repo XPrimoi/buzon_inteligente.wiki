@@ -2,7 +2,7 @@
 
 Se ha implementado un Cloudlet en un servidor Linux junto con Docker, utilizando la herramienta Docker Compose para facilitar las tareas de despliegue y configuración de los servicios de Node-RED y Mosquitto necesarios.
 
-El archivo Docker Compose utilizado se ubica en `despliegue/docker/cloudlet.yml` y es el encargado de desplegar los contenedores Docker asociados al servicio de Mosquitto y Node-RED. Para desplegar el broker MQTT se utiliza la imagen proporcionada por Eclipse Mosquitto `eclipse-mosquitto:2` que configura un servicio Mosquitto. A su vez, en otro contenedor se despliega una imagen proporcionada por Node-RED `nodered/node-red:latest` que configura un servicio Node-RED.
+El archivo Docker Compose utilizado se ubica en `despliegue/docker/cloudlet.yml` y es el encargado de desplegar los contenedores Docker asociados al servicio de Mosquitto y Node-RED. Para desplegar el broker MQTT se utiliza la imagen proporcionada por Eclipse Mosquitto `eclipse-mosquitto:2` que configura un servicio Mosquitto. A su vez, en otro contenedor se despliega una imagen proporcionada por Node-RED `nodered/node-red:latest` que configura un servicio Node-RED. Los dos contenedores se despliegan conectados a una misma red docker para facilitar la comunicación entre ellos.
 
 La estructura de carpetas del servidor se compone de una carpeta raíz `napiot` que engloba las carpetas asociadas a los servicios de Mosquitto y Node-RED:
 ```
