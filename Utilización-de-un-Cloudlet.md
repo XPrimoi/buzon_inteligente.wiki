@@ -48,7 +48,7 @@ Para comprobar el funcionamiento del servicio de mosquitto se ha añadido un nod
 
 Se han implementado las funcionalidades restantes al buzón, añadiendo así los nodos restantes al conjunto de nodos utilizados. Estos nodos se corresponden con los sensores de colisión, el sensor de presión y el LED blanco.
 
-Para optimizar el uso de las placas ESP-32 disponibles y mejorar la interacción entre sensores y actuadores, se han reorganizado los nodos entre las placas por limitaciones físicos y de funcionalidad:
+Para optimizar el uso de las placas ESP-32 disponibles y mejorar la interacción entre sensores y actuadores, se han reorganizado los nodos entre las placas por limitaciones físicas y de funcionalidad:
 - **Placa #1**: Encargada de la gestión del sensor RFID.
 - **Placa #2**: Encargada de la gestión del sensor Keypad 4x4.
 - **Placa #3**: Encargada de la gestión de los sensores y actuadores relacionados con la detección de correo: un sensor de colisión, sensores IR y sensor de presión.
