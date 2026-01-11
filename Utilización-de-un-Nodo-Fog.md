@@ -43,4 +43,62 @@ Como se muestran en las siguientes imágenes, la prueba fue satisfactoria, pudie
 </table>
 
 ## Modificaciones en el código
+
 Todos los códigos relativos a cada una de las placas han sido actualizados para intentar una conexión inicial con el Nodo Fog. En el caso de que la conexión con el broker MQTT del Nodo Fog no pueda ser establecida, pasamos a intentar conectar con el broker MQTT del Cloudlet.
+
+
+## Implementación en el Node-RED del Nodo Fog
+
+### Flujos de Node-RED
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/ddf3d818-ccfe-4cc6-9363-f9a6eca9c386" />
+<div>Flujos asociados a la placa #1</div>
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/e96332bf-9345-4658-b0dc-253d07ed5bda" />
+<div>Flujos asociados a la placa #2</div>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/97c1c840-afc3-4069-8644-5fd48e6d0b8c" />
+<div>Flujos asociados a la placa #3</div>
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/2c15b5c4-ed52-4617-b5f5-65a68f79d40f" />
+<div>Flujos asociados a la placa #4</div>
+</td>
+</tr>
+</table>
+
+### Dashboard 2.0
+<div align="center">
+<img src="https://github.com/user-attachments/assets/543750ab-2661-4cbf-bea3-a5267805dd3b" />
+<div>Dashboard del Nodo Fog</div>
+</div>
+
+### Datos recogidos en Node-RED
+<table>
+<tr>
+<td align="center">
+<img src="sube foto debug aquí" />
+<div>Datos recogidos de la placa #1</div>
+</td>
+<td align="center">
+
+<div>Datos recogidos de la placa #2</div>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="sube foto debug aquí" />
+<div>Datos recogidos de la placa #3</div>
+</td>
+<td align="center">
+<img src="sube foto debug aquí" />
+<div>Datos recogidos de la placa #4</div>
+</td>
+</tr>
+</table>
