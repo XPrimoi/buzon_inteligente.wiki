@@ -73,12 +73,6 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 </tr>
 </table>
 
-### Dashboard 2.0
-<div align="center">
-<img src="https://github.com/user-attachments/assets/543750ab-2661-4cbf-bea3-a5267805dd3b" />
-<div>Dashboard del Nodo Fog</div>
-</div>
-
 ### Datos recogidos en Node-RED
 <table>
 <tr>
@@ -87,7 +81,7 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <div>Datos recogidos de la placa #1</div>
 </td>
 <td align="center">
-
+<img src="https://github.com/user-attachments/assets/f9a837e6-f3d4-46b1-8191-e960c897f7b7" />
 <div>Datos recogidos de la placa #2</div>
 </td>
 </tr>
@@ -102,3 +96,9 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 </td>
 </tr>
 </table>
+
+### Dashboard 2.0
+<div align="center">
+<img src="https://github.com/user-attachments/assets/543750ab-2661-4cbf-bea3-a5267805dd3b" />
+<div>Dashboard del Nodo Fog</div>
+</div>
