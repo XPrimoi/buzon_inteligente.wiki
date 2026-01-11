@@ -42,5 +42,5 @@ Como se muestran en las siguientes imágenes, la prueba fue satisfactoria, pudie
 </tr>
 </table>
 
-Modificaciones en el código
+## Modificaciones en el código
 Todos los códigos relativos a cada una de las placas han sido actualizados para intentar una conexión inicial con el Nodo Fog. En el caso de que la conexión con el broker MQTT del Nodo Fog no pueda ser establecida, pasamos a intentar conectar con el broker MQTT del Cloudlet.
