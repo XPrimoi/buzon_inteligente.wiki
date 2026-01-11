@@ -42,8 +42,6 @@ Como se muestran en las siguientes imágenes, la prueba fue satisfactoria, pudie
 </tr>
 </table>
 
-Para comprobar el funcionamiento del servicio de mosquitto se ha añadido un nodo de conexión a un topic y un nodo debug para ver la información enviada por el topic. Al ejecutarlo y publicar por el topic `NAPIoT/P3` se recibe correctamente el payload de prueba del funcionamiento entre ambos. Lo mismo sucede si se utiliza el simulador de la Raspberry, se envía esa información por un topic y se recibe por el mismo a un nodo debug. 
-
 ## Reorganización de funcionalidades
 
 Se han implementado las funcionalidades restantes al buzón, añadiendo así los nodos restantes al conjunto de nodos utilizados. Estos nodos se corresponden con los sensores de colisión, el sensor de presión y el LED blanco.
