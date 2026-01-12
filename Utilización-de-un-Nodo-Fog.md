@@ -98,6 +98,6 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 
 ### Dashboard 2.0
 <div align="center">
-<img src="https://github.com/user-attachments/assets/543750ab-2661-4cbf-bea3-a5267805dd3b" />
+<img src="https://github.com/user-attachments/assets/f9a68e02-5736-4dbd-a3fb-f48b66047c9f" />
 <div>Dashboard del Nodo Fog</div>
 </div>
