@@ -67,7 +67,7 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <div>Flujos asociados a la placa #3</div>
 </td>
 <td align="center">
-<img src="https://github.com/user-attachments/assets/2c15b5c4-ed52-4617-b5f5-65a68f79d40f" />
+<img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/debug_esp4.png" />
 <div>Flujos asociados a la placa #4</div>
 </td>
 </tr>
