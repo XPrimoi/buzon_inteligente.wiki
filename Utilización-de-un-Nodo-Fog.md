@@ -85,9 +85,8 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <div>Datos recogidos de la placa #2</div>
 </td>
 </tr>
-<tr>
 <td align="center">
-<img src="sube foto debug aquí" />
+<img src="https://github.com/user-attachments/assets/1d1f5245-38dd-44f2-a1da-6fd386e55f04" />
 <div>Datos recogidos de la placa #3</div>
 </td>
 <td align="center">
