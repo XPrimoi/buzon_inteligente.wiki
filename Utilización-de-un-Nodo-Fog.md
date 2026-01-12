@@ -105,8 +105,9 @@ _Añadido en esta versión del buzón:_
 - **Iluminar RGB**: Ilumina, del color seleccionado por el usuario, el LED RGB durante 5 segundos.
 - **Encender/Apagar luz**: Enciende/Apaga la iluminación interior mediante la activación/desactivación del LED blanco del interior del buzón.
 
+En la siguiente imagen se muestra el Dashboard 2.0 implementado en el Nodo Fog junto con los nuevos botones de control:
 <div align="center">
-<img src="https://github.com/user-attachments/assets/7bcc821d-42cd-4b99-8a52-3a7aa92a76e6" />
+<img src="https://github.com/user-attachments/assets/4f5f4a7c-3ac7-4780-875c-697321b3d38f" />
 <div>Dashboard del Nodo Fog</div>
 </div>
 
