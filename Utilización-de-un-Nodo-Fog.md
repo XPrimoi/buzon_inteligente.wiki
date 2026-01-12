@@ -90,15 +90,23 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <div>Datos recogidos de la placa #3</div>
 </td>
 <td align="center">
-<img src="https://github.com/XPrimoi/buzon_inteligente/blob/main/xabier/debug_esp4.png" />
+<img width="45%" src="https://github.com/user-attachments/assets/a219f53c-c7ca-4c17-9ac1-a9ba0631c71c" />
 <div>Datos recogidos de la placa #4</div>
 </td>
 </tr>
 </table>
 
 ### Dashboard 2.0
+
+Para permitir el control de los actuadores desde el Nodo Fog, se han añadido tres botones al dashboard de Node-RED. Junto con la funcionalidad ya presente, los botones permiten:
+- **Desbloquear puerta**: Desbloquea el buzón mediante la actuación del servomotor. Debido a las limitaciones físicas, se considera que solo es posible desbloquearlo remotamente, pues el bloqueo solo puede realizarse cuando el buzón se encuentre en un estado adecuado para ello (puerta cerrada).
+ 
+_Añadido en esta versión del buzón:_
+- **Iluminar RGB**: Ilumina, del color seleccionado por el usuario, el LED RGB durante 5 segundos.
+- **Encender/Apagar luz**: Enciende/Apaga la iluminación interior mediante la activación/desactivación del LED blanco del interior del buzón.
+
 <div align="center">
-<img src="https://github.com/user-attachments/assets/f9a68e02-5736-4dbd-a3fb-f48b66047c9f" />
+<img src="https://github.com/user-attachments/assets/7bcc821d-42cd-4b99-8a52-3a7aa92a76e6" />
 <div>Dashboard del Nodo Fog</div>
 </div>
 
