@@ -8,10 +8,10 @@ El grupo está formado por:
 
 | Nombre                     | Rol         |
 | -------------------------- | ----------- |
-| Martín Suárez García       | CEO         |
-| Xabier Primoi Martínez     | Por definir |
-| André Vázquez Varela       | Por definir |
-| Alicia Sambade Mata        | Por definir |
+| Martín Suárez García       | CEO, Encargado de la placa #2         |
+| Xabier Primoi Martínez     | Encargado de la placa #4 |
+| André Vázquez Varela       | Gestor de infraestructura, Encargado de la placa #1 |
+| Alicia Sambade Mata        | Encargada de la placa #3 |
 
 ## Descripción del proyecto
 
