@@ -77,7 +77,7 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <table>
 <tr>
 <td align="center">
-<img src="sube foto debug aquí" />
+<img width="317" height="159" alt="screenshot_data_sended_by_rfid" src="https://github.com/user-attachments/assets/7bf97c50-0dc9-44d4-8933-182411b3bd78" />
 <div>Datos recogidos de la placa #1</div>
 </td>
 <td align="center">
@@ -101,3 +101,4 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <img src="https://github.com/user-attachments/assets/f9a68e02-5736-4dbd-a3fb-f48b66047c9f" />
 <div>Dashboard del Nodo Fog</div>
 </div>
+
