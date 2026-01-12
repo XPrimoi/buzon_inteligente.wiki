@@ -67,7 +67,7 @@ Todos los códigos relativos a cada una de las placas han sido actualizados para
 <div>Flujos asociados a la placa #3</div>
 </td>
 <td align="center">
-<img src="" />
+<img src="https://github.com/user-attachments/assets/76d60216-e2e9-4618-83ec-fae4d0aefafc" />
 <div>Flujos asociados a la placa #4</div>
 </td>
 </tr>
