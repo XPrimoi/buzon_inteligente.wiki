@@ -19,9 +19,12 @@ Una vez desplegado, ambos servicios quedan encendidos en sus respectivos puertos
 
 Para el acceso al Nodo Fog se han habilitado un par de direcciones web `fog.servergal.com.es` y `panel.servergal.com.es` que redirigen a la dirección IP correspondiente al nodo Fog, permitiendo acceder al este sin tener que modificar la dirección IP en el código.
 
+<img width="1920" height="1080" alt="20260113_12h56m50s_grim" src="https://github.com/user-attachments/assets/fd73761c-46f0-47ff-abc4-d5bf4c0ffa58" />
+
 ## Comprobación de funcionamiento
 
 Para comprobar que el servicio de Node-RED tiene comunicación con el servicio de Mosquitto, se ha realizado una pequeña prueba de funcionamiento. Se ha implementado un flujo en Node-RED donde inyectamos una marca temporal y se envía a un tópico del servicio MQTT local, para recuperarlo desde Node-RED y mostrarlo mediante un nodo de debug.
+
 
 Como se muestran en las siguientes imágenes, la prueba fue satisfactoria, pudiendo concluir que el Nodo Fog funciona de forma correcta.
 
