@@ -19,7 +19,7 @@ Una vez desplegado, ambos servicios quedan encendidos en sus respectivos puertos
 
 Para el acceso al Nodo Fog se han habilitado un par de direcciones web `fog.servergal.com.es` y `panel.servergal.com.es` que redirigen a la dirección IP correspondiente al nodo Fog, permitiendo acceder al este sin tener que modificar la dirección IP en el código.
 
-<img width="80%" src="https://github.com/user-attachments/assets/fd73761c-46f0-47ff-abc4-d5bf4c0ffa58" />
+<img src="https://github.com/user-attachments/assets/fd73761c-46f0-47ff-abc4-d5bf4c0ffa58" />
 
 ## Comprobación de funcionamiento
 
