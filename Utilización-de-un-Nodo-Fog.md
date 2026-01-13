@@ -19,7 +19,11 @@ Una vez desplegado, ambos servicios quedan encendidos en sus respectivos puertos
 
 Para el acceso al Nodo Fog se han habilitado un par de direcciones web `fog.servergal.com.es` y `panel.servergal.com.es` que redirigen a la dirección IP correspondiente al nodo Fog, permitiendo acceder al este sin tener que modificar la dirección IP en el código.
 
+En la siguiente imagen se muestra el flujo de Node-RED ejecutándose en local en la Raspberry Pi junto con los contenedores Docker en ejecución:
+<div align="center">
 <img src="https://github.com/user-attachments/assets/fd73761c-46f0-47ff-abc4-d5bf4c0ffa58" />
+<div>Node-RED ejecutandose en Raspbian</div>
+</div>
 
 ## Comprobación de funcionamiento
 
