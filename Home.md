@@ -34,3 +34,6 @@ Adicionalmente, cuenta con una integración con una API externa que permite, de 
 | Digital IR Receiver Module     | Conteo de cartas/paquetes                 | Si                   |
 | Digital IR Transmitter Module  | Conteo de cartas/paquetes                 | Si                   |
 
+
+
+
